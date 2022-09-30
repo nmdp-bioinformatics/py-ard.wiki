@@ -1,6 +1,14 @@
-Implement `ping` redux mode. (default ping =True)
+# `ping` mode.
 
-When `ping=True` alleles in P-groups are included in addition to the alleles in G-groups in the corresponding `lg`/`lgx` groups.
+When `ping=True` is used to create the `ARD` object, alleles in P-groups are included in addition to the alleles in G-groups in the corresponding `lg`/`lgx` groups. By default, `ping` option is set to `False`.
+
+To use the `ping` option, set the `ping` option to True.:
+```
+    my_config = {
+        "ping": True,
+    }
+    ard= ARD(config=my_config)
+```
 
 This is primarily to address situations like `C*06:17` reducing in `lgx` mode to `C*06:02` since it is in the P group `C*06:02P` but not the G group `C*06:02:01G`.
 
