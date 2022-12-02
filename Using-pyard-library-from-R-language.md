@@ -1,6 +1,13 @@
 # Using py-ard from R
 `py-ard` requires Python 3.8 or higher. Install Python using your package manager or from [Python Homepage](https://www.python.org/).
 
+You can create a virtual environment with:
+```
+cd <your-project-dir>
+python3 -m venv venv
+source venv/bin/activate 
+```
+
 ## Install `reticulate` R package
 The R library `reticulate` allows calling Python packages from R.
 ```
@@ -13,9 +20,9 @@ Load `reticulate` library in R.
 library(reticulate)
 ```
 
-If using virtual environments, call `use_virtualenv` function.
+If using virtual environments, call `use_virtualenv` function to point to the virtual environment you created.
 ```
-use_virtualenv('~/py-ard/venv/')
+use_virtualenv('venv/')
 ```
 
 Verify your Python environment
