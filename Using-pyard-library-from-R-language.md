@@ -40,8 +40,8 @@ py_install('py-ard')
 Import `pyard` library and get the `ARD` python object. 
 ```
 pyard <- import('pyard')
-ard <- pyard$ARD()
-reduced_alleles <- ard$redux_gl('A*01:01:01/A*01:AB', 'lgx')
+ard <- pyard$init()
+reduced_alleles <- ard$redux('A*01:01:01/A*01:AB', 'lgx')
 ``` 
 Produces:
 ```
