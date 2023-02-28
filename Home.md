@@ -2,9 +2,9 @@ Welcome to the py-ard wiki!
 
 
 ## Plan
-1. 0.6 release (test cases)
-2. 0.7 release
-3. 0.8 release
+1. ~0.6 release (test cases)~
+2. ~0.7 release~
+3. ~0.8 release~
 4. 1.0 release
 5. fork, rename 
 - (py-ard goes into bugfix mode)
