@@ -1,4 +1,5 @@
-# Using py-ard from R
+# Using py-ard from R Programming Language
+
 `py-ard` requires Python 3.8 or higher. Install Python using your package manager or from [Python Homepage](https://www.python.org/).
 
 You can create a virtual environment with:
