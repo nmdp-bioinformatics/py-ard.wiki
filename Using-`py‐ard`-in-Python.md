@@ -1,5 +1,3 @@
-## Using `py-ard`
-
 ### Using `py-ard` from Python code
 
 `py-ard` can be used in a program to reduce/expand HLA GL String representation. If pyard discovers an invalid Allele, it'll throw an Invalid Exception, not silently return an empty result.
